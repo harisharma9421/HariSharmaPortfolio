@@ -1,0 +1,687 @@
+{
+  "_instructions": "Edit this file whenever you want to update your resume/portfolio content. Changes reflect live on the portfolio website (in dev mode via hot reload, or after rebuild in production).",
+  "profile": {
+    "id": 1,
+    "fullName": "Hari Sharma",
+    "title": "Full Stack Software Engineer",
+    "tagline": "Where Logic Meets Magic.",
+    "heroDescription": "Full Stack Software Engineer with hands-on experience building scalable, enterprise-grade web applications using Java, Spring Boot, React.js, and SQL.",
+    "aboutIntro": "Full Stack Software Engineer with hands-on experience building scalable, enterprise-grade web applications using Java, Spring Boot, React.js, and Node.js. Experienced across banking, education, and real-time communication domains, with a strong focus on system design, clean enterprise code, and backend security. Currently expanding into Cloud/DevOps practices including Docker and CI/CD pipelines.",
+    "educationSummary": "B.Tech. – Computer Engineering at MIT Academy of Engineering, Pune (2023 – 2027, CGPA: 8.28/10) | Diploma – Computer Engineering at Institute of Engineering and Technical Education Kannad (MSBTE, 92.07%, 2024).",
+    "careerObjectives": "To build scalable, secure, and maintainable software systems across backend engineering, system design, enterprise code architecture, and Cloud/DevOps infrastructure.",
+    "developerJourney": "Completed a Diploma in Computer Engineering with 92.07%, gained hands-on experience at Super 30 (Full Stack Java) and SmartBridge (AI/ML), and am pursuing a B.Tech. in Computer Engineering at MIT Academy of Engineering.",
+    "technicalInterests": "Full Stack Java & Spring Boot, System Design, Enterprise Code Architecture, React.js, Security (JWT, BCrypt, RBAC), Cloud/DevOps, Docker, and CI/CD Pipelines.",
+    "availableForHire": true,
+    "location": "Pune, Maharashtra, India – 412105",
+    "contactEmail": "harisharmams9890@gmail.com",
+    "githubUrl": "https://github.com/harisharma9421",
+    "linkedinUrl": "https://linkedin.com/in/hari-s-b485b4222",
+    "portraitUrl": "/images/hari-portrait.webp"
+  },
+  "projects": [
+    {
+      "id": 1,
+      "slug": "budget-planner-expense-tracker",
+      "title": "Budget Planner & Expense Tracker",
+      "shortDescription": "Personal finance management application integrating the Government SETU API to fetch live, real-time bank account transactions directly into the app.",
+      "problemStatement": "Manual expense entry is time-consuming and prone to errors, making accurate personal budgeting difficult.",
+      "solutionOverview": "Built a personal finance management application that integrates the Government SETU API to fetch live, real-time bank account transactions directly into the app.",
+      "architectureNotes": "Frontend -> REST API Backend -> Government SETU API Integration -> Live Transaction Budgeting & Categorization Engine.",
+      "engineeringDecisions": "Integrated live bank transaction fetching via SETU API to replace manual entry and layered budgeting/categorization features directly on top of real transaction data.",
+      "features": [
+        "Live, real-time bank account transaction fetching via Government SETU API",
+        "Seamless transaction import replacing manual expense entry",
+        "Budgeting and spending categorization on top of live transaction data"
+      ],
+      "techStack": [
+        "Full Stack",
+        "SETU API",
+        "REST"
+      ],
+      "metrics": [
+        "Live Bank Sync",
+        "SETU API",
+        "Real-Time Tracking"
+      ],
+      "screenshots": [],
+      "category": "FULL_STACK",
+      "status": "ACTIVE",
+      "houseTheme": "GRYFFINDOR",
+      "roleLabel": "Full Stack Developer",
+      "timelineLabel": "Jul 2025",
+      "githubUrl": "https://github.com/harrysharmawork-glitch/BudgetPlannerAndExpenseTracker",
+      "liveDemoUrl": null,
+      "thumbnailUrl": "/images/projects/budget-planner.webp",
+      "displayOrder": 1,
+      "featured": true
+    },
+    {
+      "id": 2,
+      "slug": "assetflow",
+      "title": "AssetFlow – Asset Management System",
+      "shortDescription": "Company asset management system to track organizational assets (laptops, projectors), custodian assignments, and repair/maintenance workflows.",
+      "problemStatement": "Organizations lose visibility into who holds hardware assets and struggle to track repair and maintenance lifecycles end-to-end.",
+      "solutionOverview": "Building a full-stack company asset management system with custodian/holder assignment and a structured repair and maintenance workflow.",
+      "architectureNotes": "Full Stack Web Application with asset registry, custodian assignment module, and end-to-end repair tracking workflow.",
+      "engineeringDecisions": "Following structured GitHub project management practices, including Gantt charts, for planning, milestone tracking, and collaboration.",
+      "features": [
+        "Organizational asset tracking (laptops, projectors, etc.) with custodian assignment",
+        "Repair and maintenance workflow to log, track, and resolve requests end-to-end",
+        "Structured GitHub project management with Gantt charts and milestones"
+      ],
+      "techStack": [
+        "Full Stack",
+        "GitHub Projects"
+      ],
+      "metrics": [
+        "In Progress",
+        "Custodian Tracking",
+        "Repair Workflow"
+      ],
+      "screenshots": [],
+      "category": "FULL_STACK",
+      "status": "ACTIVE",
+      "houseTheme": "RAVENCLAW",
+      "roleLabel": "Full Stack Developer",
+      "timelineLabel": "2025",
+      "githubUrl": "https://github.com/harisharma9421/AssetFlow",
+      "liveDemoUrl": null,
+      "thumbnailUrl": "/images/projects/assetflow.webp",
+      "displayOrder": 2,
+      "featured": true
+    },
+    {
+      "id": 3,
+      "slug": "mini-core-banking-system",
+      "title": "Mini Core Banking System",
+      "shortDescription": "Full-stack banking system with role-based login (Admin/Customer), KYC management, JWT & BCrypt security, and transaction workflows.",
+      "problemStatement": "Banking workflows require strict access control, zero data integrity failures, and protection against session vulnerabilities.",
+      "solutionOverview": "Architected a full-stack banking system featuring role-based login (Admin/Customer), KYC management, and secure transaction workflows using Spring Boot, Spring Security, React.js, and MySQL.",
+      "architectureNotes": "React.js Frontend -> Spring Boot & Spring Security (JWT + BCrypt) -> Hibernate ORM with Connection Pooling -> MySQL.",
+      "engineeringDecisions": "Optimized Hibernate queries and connection pooling to reduce API response time by 35%; implemented JWT and BCrypt for secure session handling.",
+      "features": [
+        "Role-based access control (Admin/Customer) and KYC management",
+        "100+ test transactions processed with zero data integrity failures",
+        "JWT authentication with BCrypt password hashing"
+      ],
+      "techStack": [
+        "Spring Boot",
+        "Spring Security",
+        "React.js",
+        "MySQL",
+        "JWT",
+        "BCrypt"
+      ],
+      "metrics": [
+        "35% Faster APIs",
+        "100+ Test Txns",
+        "Zero Auth Issues"
+      ],
+      "screenshots": [],
+      "category": "FULL_STACK",
+      "status": "PRODUCTION",
+      "houseTheme": "SLYTHERIN",
+      "roleLabel": "Full Stack Java Developer",
+      "timelineLabel": "Jul 2025 – Aug 2025",
+      "githubUrl": "https://github.com/harisharma9421/CoreBankingSystem",
+      "liveDemoUrl": null,
+      "thumbnailUrl": "/images/projects/core-banking.webp",
+      "displayOrder": 3,
+      "featured": true
+    },
+    {
+      "id": 4,
+      "slug": "chatmate",
+      "title": "Chatmate – Real-Time Chat Application",
+      "shortDescription": "Cross-platform real-time messaging app built with Flutter and Firebase, delivering concurrent messages under 500ms latency.",
+      "problemStatement": "Local-only storage approaches cause data sync errors and poor responsiveness in concurrent cross-platform chat apps.",
+      "solutionOverview": "Developed a cross-platform real-time messaging app using Flutter, Dart, Firebase Authentication, and Firestore with a responsive Material Design UI.",
+      "architectureNotes": "Flutter/Dart Client (Material Design UI) -> Firebase Authentication -> Cloud Firestore Real-Time Sync.",
+      "engineeringDecisions": "Adopted Firestore cloud persistence to cut data sync errors by 90% and crafted Material Design UX to improve retention flow by ~30%.",
+      "features": [
+        "Concurrent real-time messaging with under 500ms delivery latency",
+        "Firebase Authentication and Firestore reducing sync errors by 90%",
+        "Responsive Material Design UI improving user retention flow by ~30%"
+      ],
+      "techStack": [
+        "Flutter",
+        "Dart",
+        "Firebase",
+        "Firestore"
+      ],
+      "metrics": [
+        "<500ms Latency",
+        "90% Fewer Sync Errors",
+        "+30% Retention"
+      ],
+      "screenshots": [],
+      "category": "MOBILE",
+      "status": "PRODUCTION",
+      "houseTheme": "HUFFLEPUFF",
+      "roleLabel": "Flutter Developer",
+      "timelineLabel": "Nov 2024 – Dec 2024",
+      "githubUrl": "https://github.com/harisharma9421/Chatmate",
+      "liveDemoUrl": null,
+      "thumbnailUrl": "/images/projects/chatmate.webp",
+      "displayOrder": 4,
+      "featured": false
+    }
+  ],
+  "skills": [
+    {
+      "id": 1,
+      "name": "Java",
+      "category": "PROGRAMMING_LANGUAGES",
+      "iconKey": "coffee",
+      "displayOrder": 1
+    },
+    {
+      "id": 2,
+      "name": "Python",
+      "category": "PROGRAMMING_LANGUAGES",
+      "iconKey": "terminal",
+      "displayOrder": 2
+    },
+    {
+      "id": 3,
+      "name": "JavaScript",
+      "category": "PROGRAMMING_LANGUAGES",
+      "iconKey": "braces",
+      "displayOrder": 3
+    },
+    {
+      "id": 4,
+      "name": "SQL",
+      "category": "PROGRAMMING_LANGUAGES",
+      "iconKey": "database",
+      "displayOrder": 4
+    },
+    {
+      "id": 5,
+      "name": "React.js",
+      "category": "FRONTEND",
+      "iconKey": "atom",
+      "displayOrder": 5
+    },
+    {
+      "id": 6,
+      "name": "Flutter",
+      "category": "FRONTEND",
+      "iconKey": "layers",
+      "displayOrder": 6
+    },
+    {
+      "id": 7,
+      "name": "HTML5",
+      "category": "FRONTEND",
+      "iconKey": "layout",
+      "displayOrder": 7
+    },
+    {
+      "id": 8,
+      "name": "CSS3",
+      "category": "FRONTEND",
+      "iconKey": "palette",
+      "displayOrder": 8
+    },
+    {
+      "id": 9,
+      "name": "Responsive Design",
+      "category": "FRONTEND",
+      "iconKey": "sparkles",
+      "displayOrder": 9
+    },
+    {
+      "id": 10,
+      "name": "Spring Boot",
+      "category": "BACKEND",
+      "iconKey": "leaf",
+      "displayOrder": 10
+    },
+    {
+      "id": 11,
+      "name": "Spring Security",
+      "category": "BACKEND",
+      "iconKey": "shield",
+      "displayOrder": 11
+    },
+    {
+      "id": 12,
+      "name": "Node.js",
+      "category": "BACKEND",
+      "iconKey": "network",
+      "displayOrder": 12
+    },
+    {
+      "id": 13,
+      "name": "Express.js",
+      "category": "BACKEND",
+      "iconKey": "webhook",
+      "displayOrder": 13
+    },
+    {
+      "id": 14,
+      "name": "Hibernate",
+      "category": "BACKEND",
+      "iconKey": "git-branch",
+      "displayOrder": 14
+    },
+    {
+      "id": 15,
+      "name": "MySQL",
+      "category": "DATABASES",
+      "iconKey": "server",
+      "displayOrder": 15
+    },
+    {
+      "id": 16,
+      "name": "MongoDB",
+      "category": "DATABASES",
+      "iconKey": "hard-drive",
+      "displayOrder": 16
+    },
+    {
+      "id": 17,
+      "name": "PostgreSQL",
+      "category": "DATABASES",
+      "iconKey": "database",
+      "displayOrder": 17
+    },
+    {
+      "id": 18,
+      "name": "Firebase",
+      "category": "DATABASES",
+      "iconKey": "zap",
+      "displayOrder": 18
+    },
+    {
+      "id": 19,
+      "name": "JWT Authentication",
+      "category": "BACKEND",
+      "iconKey": "shield",
+      "displayOrder": 19
+    },
+    {
+      "id": 20,
+      "name": "BCrypt",
+      "category": "BACKEND",
+      "iconKey": "shield",
+      "displayOrder": 20
+    },
+    {
+      "id": 21,
+      "name": "Role-Based Access Control",
+      "category": "BACKEND",
+      "iconKey": "shield",
+      "displayOrder": 21
+    },
+    {
+      "id": 22,
+      "name": "Docker (Learning)",
+      "category": "CLOUD_DEVOPS",
+      "iconKey": "box",
+      "displayOrder": 22
+    },
+    {
+      "id": 23,
+      "name": "CI/CD Pipelines (Learning)",
+      "category": "CLOUD_DEVOPS",
+      "iconKey": "workflow",
+      "displayOrder": 23
+    },
+    {
+      "id": 24,
+      "name": "Git",
+      "category": "DEV_TOOLS",
+      "iconKey": "git-merge",
+      "displayOrder": 24
+    },
+    {
+      "id": 25,
+      "name": "GitHub",
+      "category": "DEV_TOOLS",
+      "iconKey": "code-2",
+      "displayOrder": 25
+    },
+    {
+      "id": 26,
+      "name": "Postman",
+      "category": "DEV_TOOLS",
+      "iconKey": "send",
+      "displayOrder": 26
+    },
+    {
+      "id": 27,
+      "name": "VS Code",
+      "category": "DEV_TOOLS",
+      "iconKey": "code",
+      "displayOrder": 27
+    },
+    {
+      "id": 28,
+      "name": "IntelliJ IDEA",
+      "category": "DEV_TOOLS",
+      "iconKey": "code-2",
+      "displayOrder": 28
+    },
+    {
+      "id": 29,
+      "name": "Maven",
+      "category": "DEV_TOOLS",
+      "iconKey": "package",
+      "displayOrder": 29
+    }
+  ],
+  "experiences": [
+    {
+      "id": 1,
+      "title": "Diploma – Computer Engineering",
+      "organization": "Institute of Engineering and Technical Education Kannad",
+      "period": "2024",
+      "type": "EDUCATION",
+      "description": "Completed MSBTE Diploma in Computer Engineering with 92.07%.",
+      "highlights": [],
+      "techRunes": [
+        "Computer Engineering",
+        "MSBTE",
+        "92.07%"
+      ],
+      "displayOrder": 1
+    },
+    {
+      "id": 2,
+      "title": "Full Stack Java Developer (Internship)",
+      "organization": "Super 30 • Pune, India",
+      "period": "Jun 2025 – Aug 2025",
+      "type": "INTERNSHIP",
+      "description": "Built a Mini Core Banking System with Spring Boot, React.js, MySQL, and JWT-based security.",
+      "highlights": [],
+      "techRunes": [
+        "Java",
+        "Spring Boot",
+        "React.js",
+        "MySQL",
+        "JWT"
+      ],
+      "displayOrder": 2
+    },
+    {
+      "id": 3,
+      "title": "Python Developer / AI-ML Trainee",
+      "organization": "SmartBridge • Remote",
+      "period": "Jun 2025 – Aug 2025",
+      "type": "INTERNSHIP",
+      "description": "Completed hands-on AI/ML training covering data preprocessing and regression models in Python.",
+      "highlights": [],
+      "techRunes": [
+        "Python",
+        "NumPy",
+        "Pandas",
+        "Scikit-learn"
+      ],
+      "displayOrder": 3
+    },
+    {
+      "id": 4,
+      "title": "B.Tech. – Computer Engineering",
+      "organization": "MIT Academy of Engineering, Pune",
+      "period": "2023 – 2027",
+      "type": "EDUCATION",
+      "description": "Pursuing B.Tech. in Computer Engineering (CGPA: 8.28/10) • Coding Ninjas 10X Club Management Team.",
+      "highlights": [],
+      "techRunes": [
+        "Computer Engineering",
+        "CGPA 8.28/10",
+        "Java",
+        "DSA"
+      ],
+      "displayOrder": 4
+    }
+  ],
+  "achievements": [
+    {
+      "id": 1,
+      "title": "Design Fundamentals with AI",
+      "issuer": "Adobe (via Coursera)",
+      "issueDate": "2025",
+      "category": "CERTIFICATION",
+      "description": "AI/ML, UX Design, Visual Design Principles.",
+      "credentialId": null,
+      "verificationUrl": "/certifications/Adobe generative AI.pdf",
+      "certificateImageUrl": "/certifications/Adobe generative AI.pdf",
+      "frameStyle": "ARCH",
+      "displayOrder": 1
+    },
+    {
+      "id": 2,
+      "title": "The Complete JavaScript Certification",
+      "issuer": "71-hour Intensive Course",
+      "issueDate": "2024",
+      "category": "CERTIFICATION",
+      "description": "JavaScript, Node.js, React.js, HTML, CSS (71-hour intensive course).",
+      "credentialId": null,
+      "verificationUrl": "/certifications/javascript certificate.pdf",
+      "certificateImageUrl": "/certifications/javascript certificate.pdf",
+      "frameStyle": "RECTANGLE",
+      "displayOrder": 2
+    },
+    {
+      "id": 3,
+      "title": "Java Fundamentals – Aggregate: 89/100",
+      "issuer": "Java Certification",
+      "issueDate": "2024",
+      "category": "CERTIFICATION",
+      "description": "Java, DSA, Spring Boot, Hibernate — Aggregate score: 89/100.",
+      "credentialId": null,
+      "verificationUrl": "/certifications/java certificate.pdf",
+      "certificateImageUrl": "/certifications/java certificate.pdf",
+      "frameStyle": "ARCH",
+      "displayOrder": 3
+    },
+    {
+      "id": 4,
+      "title": "Super 30 Full Stack Java Development Internship",
+      "issuer": "Super 30",
+      "issueDate": "2025",
+      "category": "CERTIFICATION",
+      "description": "Successfully completed the Super 30 Full Stack Java Development Internship, delivering a production-ready Mini Core Banking System with Spring Boot, React.js, and MySQL.",
+      "credentialId": null,
+      "verificationUrl": "/certifications/Super 30 Completion.pdf",
+      "certificateImageUrl": "/certifications/Super 30 Completion.pdf",
+      "frameStyle": "RECTANGLE",
+      "displayOrder": 4
+    },
+    {
+      "id": 5,
+      "title": "SmartBridge Python / AI-ML Training",
+      "issuer": "SmartBridge",
+      "issueDate": "2025",
+      "category": "CERTIFICATION",
+      "description": "Hands-on AI/ML training program covering model building, data preprocessing, and project implementation.",
+      "credentialId": null,
+      "verificationUrl": "/certifications/Certificate - SmartBridge.pdf",
+      "certificateImageUrl": "/certifications/Certificate - SmartBridge.pdf",
+      "frameStyle": "ARCH",
+      "displayOrder": 5
+    },
+    {
+      "id": 6,
+      "title": "CCNA – Cisco Networking",
+      "issuer": "Cisco",
+      "issueDate": "2025",
+      "category": "CERTIFICATION",
+      "description": "Cisco Certified Network Associate networking fundamentals and infrastructure certification.",
+      "credentialId": null,
+      "verificationUrl": "/certifications/CCNA Cisco.pdf",
+      "certificateImageUrl": "/certifications/CCNA Cisco.pdf",
+      "frameStyle": "RECTANGLE",
+      "displayOrder": 6
+    },
+    {
+      "id": 7,
+      "title": "Cyber Security Certification",
+      "issuer": "Cyber Security Program",
+      "issueDate": "2025",
+      "category": "CERTIFICATION",
+      "description": "Foundational cybersecurity principles, threat awareness, and secure engineering practices.",
+      "credentialId": null,
+      "verificationUrl": "/certifications/Cyber security.pdf",
+      "certificateImageUrl": "/certifications/Cyber security.pdf",
+      "frameStyle": "ARCH",
+      "displayOrder": 7
+    },
+    {
+      "id": 8,
+      "title": "IBM Design Certification",
+      "issuer": "IBM",
+      "issueDate": "2025",
+      "category": "CERTIFICATION",
+      "description": "Enterprise Design Thinking and user-centered design credential from IBM.",
+      "credentialId": "IBMDesign20250910-31-dg7829",
+      "verificationUrl": "/certifications/IBMDesign20250910-31-dg7829.pdf",
+      "certificateImageUrl": "/certifications/IBMDesign20250910-31-dg7829.pdf",
+      "frameStyle": "RECTANGLE",
+      "displayOrder": 8
+    },
+    {
+      "id": 9,
+      "title": "IBM SkillsBuild Completion Certificate",
+      "issuer": "IBM SkillsBuild",
+      "issueDate": "2025",
+      "category": "CERTIFICATION",
+      "description": "Completed IBM SkillsBuild technical learning track and practical assessments.",
+      "credentialId": null,
+      "verificationUrl": "/certifications/Completion Certificate _ SkillsBuild.pdf",
+      "certificateImageUrl": "/certifications/Completion Certificate _ SkillsBuild.pdf",
+      "frameStyle": "ARCH",
+      "displayOrder": 9
+    },
+    {
+      "id": 10,
+      "title": "Python Certification",
+      "issuer": "Python Training",
+      "issueDate": "2025",
+      "category": "CERTIFICATION",
+      "description": "Python programming, scripting, and data analysis certification.",
+      "credentialId": null,
+      "verificationUrl": "/certifications/Python certificate.pdf",
+      "certificateImageUrl": "/certifications/Python certificate.pdf",
+      "frameStyle": "RECTANGLE",
+      "displayOrder": 10
+    },
+    {
+      "id": 11,
+      "title": "LinkedIn Learning Certificate",
+      "issuer": "LinkedIn Learning",
+      "issueDate": "2025",
+      "category": "CERTIFICATION",
+      "description": "Verified professional skill certification completed on LinkedIn Learning.",
+      "credentialId": null,
+      "verificationUrl": "/certifications/linkedin.pdf",
+      "certificateImageUrl": "/certifications/linkedin.pdf",
+      "frameStyle": "ARCH",
+      "displayOrder": 11
+    },
+    {
+      "id": 12,
+      "title": "NxtWave Certificate",
+      "issuer": "NxtWave",
+      "issueDate": "2025",
+      "category": "CERTIFICATION",
+      "description": "Technical workshop and development credential from NxtWave.",
+      "credentialId": null,
+      "verificationUrl": "/certifications/nxt wave.jpg",
+      "certificateImageUrl": "/certifications/nxt wave.jpg",
+      "frameStyle": "RECTANGLE",
+      "displayOrder": 12
+    },
+    {
+      "id": 13,
+      "title": "Hack2skill Certificate",
+      "issuer": "Hack2skill",
+      "issueDate": "2025",
+      "category": "HACKATHON",
+      "description": "Recognized participation and achievement in Hack2skill innovation challenge.",
+      "credentialId": null,
+      "verificationUrl": "/certifications/Hack2skill-Certificate.png",
+      "certificateImageUrl": "/certifications/Hack2skill-Certificate.png",
+      "frameStyle": "ARCH",
+      "displayOrder": 13
+    },
+    {
+      "id": 14,
+      "title": "Hackathon Participation Certificate",
+      "issuer": "Hackathon",
+      "issueDate": "2025",
+      "category": "HACKATHON",
+      "description": "Certificate of participation for building and pitching a technical solution in a competitive hackathon.",
+      "credentialId": null,
+      "verificationUrl": "/certifications/Hackathon Participation Certificate.pdf",
+      "certificateImageUrl": "/certifications/Hackathon Participation Certificate.pdf",
+      "frameStyle": "RECTANGLE",
+      "displayOrder": 14
+    },
+    {
+      "id": 15,
+      "title": "Additional Certification",
+      "issuer": "Verified Credential",
+      "issueDate": "2025",
+      "category": "CERTIFICATION",
+      "description": "Verified technical credential.",
+      "credentialId": "c135acd1-c4f5-4ac6-a116-e4616db78e86",
+      "verificationUrl": "/certifications/c135acd1-c4f5-4ac6-a116-e4616db78e86.pdf",
+      "certificateImageUrl": "/certifications/c135acd1-c4f5-4ac6-a116-e4616db78e86.pdf",
+      "frameStyle": "ARCH",
+      "displayOrder": 15
+    },
+    {
+      "id": 16,
+      "title": "Certificate of Achievement",
+      "issuer": "Verified Credential",
+      "issueDate": "2025",
+      "category": "AWARD",
+      "description": "Certificate of achievement and recognition.",
+      "credentialId": null,
+      "verificationUrl": "/certifications/certificate.png",
+      "certificateImageUrl": "/certifications/certificate.png",
+      "frameStyle": "RECTANGLE",
+      "displayOrder": 16
+    },
+    {
+      "id": 17,
+      "title": "92.07% in Diploma – Computer Engineering (MSBTE)",
+      "issuer": "MSBTE",
+      "issueDate": "2024",
+      "category": "EXTRACURRICULAR",
+      "description": "Scored 92.07% in Diploma – Computer Engineering (MSBTE), demonstrating consistent academic excellence.",
+      "credentialId": null,
+      "verificationUrl": null,
+      "certificateImageUrl": null,
+      "frameStyle": "ARCH",
+      "displayOrder": 17
+    },
+    {
+      "id": 18,
+      "title": "Management Team – Coding Ninjas 10X Club",
+      "issuer": "MIT Academy of Engineering",
+      "issueDate": "Feb 2025 – Present",
+      "category": "EXTRACURRICULAR",
+      "description": "Serving on the Management Team at Coding Ninjas 10X Club, organizing coding events and driving community engagement at MIT Academy of Engineering.",
+      "credentialId": null,
+      "verificationUrl": null,
+      "certificateImageUrl": null,
+      "frameStyle": "RECTANGLE",
+      "displayOrder": 18
+    }
+  ],
+  "activeResume": {
+    "id": 1,
+    "originalFilename": "Hari_Sharma_Resume.pdf",
+    "storedFilename": "Hari_Sharma_Resume.pdf",
+    "versionLabel": "v1.0",
+    "fileSizeBytes": 0,
+    "contentType": "application/pdf",
+    "active": true,
+    "uploadedAt": "2026-12-21T00:00:00Z"
+  }
+}

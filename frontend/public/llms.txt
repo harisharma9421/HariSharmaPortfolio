@@ -1,0 +1,14 @@
+# The Developer's Grimoire — Hari Sharma
+
+> Full Stack & Backend Software Developer specializing in Java, Spring Boot, React.js, Next.js, Node.js, and SQL/MySQL/PostgreSQL.
+
+## Key Sections
+- [Home](/): Overview, interactive 3D Grand Staircase, projects, skills, railway timeline, certificates, resume, and Owl Post contact.
+- [About](/about): Education, background, and engineering focus.
+- [Projects](/projects): Featured full-stack and backend projects plus live GitHub repositories.
+- [Skills](/skills): Technical stack across Java, Spring Boot, React.js, databases, and DevOps (learning).
+- [Experience](/experience): Interactive railway timeline covering Diploma, Super 30 Internship, SmartBridge AI/ML Training, and B.Tech. Computer Engineering.
+- [Achievements](/achievements): Verified certificates gallery with preview viewer.
+- [Resume](/resume): Full-width responsive resume preview and downloadable PDF (`/Hari_Sharma_Resume.pdf`).
+- [Contact](/contact): Validated Owl Post email contact form.
+- [Recruiter View](/recruiter): Fast, distraction-free executive summary.

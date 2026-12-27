@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="The Developer's Grimoire">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1A1728" />
+      <stop offset="55%" stop-color="#10101C" />
+      <stop offset="100%" stop-color="#3B1520" />
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFF0C4" />
+      <stop offset="45%" stop-color="#E8C176" />
+      <stop offset="100%" stop-color="#B38735" />
+    </linearGradient>
+  </defs>
+
+  <!-- Shielded Grimoire Badge -->
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="url(#bg)" stroke="url(#gold)" stroke-width="3" />
+  <rect x="6.5" y="6.5" width="51" height="51" rx="10.5" fill="none" stroke="#C9A45C" stroke-opacity="0.45" stroke-width="1.2" />
+
+  <!-- Top Magical 4-Point Sparkle -->
+  <path
+    d="M32 10 L33.7 14.3 L38 16 L33.7 17.7 L32 22 L30.3 17.7 L26 16 L30.3 14.3 Z"
+    fill="url(#gold)"
+  />
+
+  <!-- Crisp HS Monogram -->
+  <text
+    x="32"
+    y="45"
+    text-anchor="middle"
+    fill="url(#gold)"
+    font-family="Georgia, 'Times New Roman', serif"
+    font-weight="700"
+    font-size="25"
+    letter-spacing="1.5"
+  >HS</text>
+
+  <!-- Ornamental Bottom Rule -->
+  <line x1="17" y1="51" x2="47" y2="51" stroke="url(#gold)" stroke-width="1.5" stroke-linecap="round" stroke-opacity="0.8" />
+</svg>
