@@ -1,0 +1,38 @@
+{
+  "specVersion": "1.0",
+  "host": {
+    "displayName": "Hari Sharma — The Developer's Grimoire"
+  },
+  "entries": [
+    {
+      "identifier": "urn:air:harisharma.dev:portfolio:main",
+      "displayName": "The Developer's Grimoire Portfolio",
+      "type": "application/json",
+      "data": {
+        "name": "Hari Sharma",
+        "title": "Java, Spring Boot & Backend Software Developer",
+        "skills": [
+          "Java",
+          "Spring Boot",
+          "Node.js",
+          "SQL",
+          "MySQL",
+          "PostgreSQL",
+          "REST APIs",
+          "System Design",
+          "Cloud/DevOps"
+        ],
+        "github": "https://github.com/harisharma9421",
+        "resumePath": "/Hari_Sharma_Resume.pdf",
+        "llmsIndex": "/llms.txt",
+        "dailyProphet": "/daily-prophet"
+      },
+      "description": "Personal software engineering portfolio of Hari Sharma featuring backend projects, experience railway timeline, verified certifications, resume, and live GitHub developer chronicles.",
+      "representativeQueries": [
+        "Who is Hari Sharma and what is his backend tech stack?",
+        "Show Hari Sharma's Java and Spring Boot projects and resume",
+        "What is Hari Sharma's latest GitHub activity in The Daily Prophet?"
+      ]
+    }
+  ]
+}

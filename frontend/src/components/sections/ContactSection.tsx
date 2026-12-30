@@ -9,6 +9,7 @@ import { useGrimoire } from "@/context/GrimoireContext";
 import type { PortfolioProfile } from "@/types/portfolio";
 import type { OwlDeliveryState } from "@/components/three/OwleryScene";
 import { CornerFlourishes, WaxSealBadge } from "@/components/ui/OrnamentalFrame";
+import { DeferredScene } from "@/components/three/DeferredScene";
 import { MagicalSceneLoader } from "@/components/three/MagicalSceneLoader";
 
 const OwleryScene = dynamic(() => import("@/components/three/OwleryScene"), {
@@ -549,15 +550,17 @@ export function ContactSection({ profile }: { profile: PortfolioProfile }) {
               ref={perchRef}
               className="day-inverse relative w-full h-[230px] sm:h-[300px] lg:h-[360px] rounded-frame border border-gold/35 bg-gradient-to-b from-[#0E162B] via-[#0B1020] to-[#080B12] overflow-hidden"
             >
-              <OwleryScene
-                deliveryState={deliveryState}
-                skipAnimation={skipAnim || reducedMotion}
-                onDeliveryComplete={() => setDeliveryState("delivered")}
-                stageRef={stageRef}
-                deskRef={deskRef}
-                perchRef={perchRef}
-                portraitRef={portraitRef}
-              />
+              <DeferredScene className="w-full h-full" loadingTitle="Opening Owlery Window">
+                <OwleryScene
+                  deliveryState={deliveryState}
+                  skipAnimation={skipAnim || reducedMotion}
+                  onDeliveryComplete={() => setDeliveryState("delivered")}
+                  stageRef={stageRef}
+                  deskRef={deskRef}
+                  perchRef={perchRef}
+                  portraitRef={portraitRef}
+                />
+              </DeferredScene>
             </div>
             <div className="p-3.5 rounded-frame border border-gold/30 day-panel bg-[#0B1020] flex flex-wrap items-center justify-between gap-2 text-xs font-mono">
               <span className="inline-flex items-center gap-1.5 text-gold-pale">

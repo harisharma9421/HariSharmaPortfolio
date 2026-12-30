@@ -1,0 +1,112 @@
+name: CI — Pre-Deployment Checks
+
+on:
+  push:
+    branches:
+      - main
+      - preview
+      - "feat/**"
+      - "fix/**"
+      - "chore/**"
+  pull_request:
+    branches:
+      - main
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  frontend-checks:
+    name: Typecheck, Lint, Build & Smoke Test
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: frontend
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+          cache: "npm"
+          cache-dependency-path: frontend/package-lock.json
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Check no secret env files are committed
+        run: |
+          if [ -f ".env.local" ] || [ -f ".env" ]; then
+            echo "::error::Secret env file committed inside frontend/"
+            exit 1
+          fi
+          if grep -rn "NEXT_PUBLIC_GITHUB_TOKEN" src/; then
+            echo "::error::Never prefix GITHUB_TOKEN with NEXT_PUBLIC_!"
+            exit 1
+          fi
+
+      - name: Verify required static assets & manifests
+        run: |
+          for file in \
+            "public/.well-known/ard.json" \
+            "public/llms.txt" \
+            "public/Hari_Sharma_Resume.pdf" \
+            "src/fonts/harry-potter.ttf"; do
+            if [ ! -f "$file" ]; then
+              echo "::error::Missing required file: $file"
+              exit 1
+            fi
+          done
+          node -e "JSON.parse(require('fs').readFileSync('public/.well-known/ard.json','utf8')); console.log('ard.json valid JSON')"
+
+      - name: TypeScript typecheck
+        run: npx tsc --noEmit
+
+      - name: ESLint check
+        run: npm run lint
+
+      - name: Production dependency audit (high+)
+        run: npm audit --omit=dev --audit-level=high
+        continue-on-error: true
+
+      - name: Next.js production build
+        env:
+          NEXT_PUBLIC_SITE_URL: https://example.vercel.app
+        run: npm run build
+
+      - name: Live route & SEO smoke test
+        run: |
+          npx next start -p 3100 -H 127.0.0.1 > /tmp/next.log 2>&1 &
+          SERVER_PID=$!
+          trap "kill $SERVER_PID 2>/dev/null || true" EXIT
+
+          for i in $(seq 1 30); do
+            if curl -sf http://127.0.0.1:3100/robots.txt > /dev/null; then
+              break
+            fi
+            sleep 0.5
+          done
+
+          for route in "/" "/about" "/projects" "/skills" "/experience" "/achievements" "/daily-prophet" "/resume" "/contact" "/recruiter" "/robots.txt" "/sitemap.xml" "/llms.txt" "/.well-known/ard.json"; do
+            STATUS=$(curl -s -o /dev/null -w "%{http_code}" "http://127.0.0.1:3100${route}")
+            echo "$route -> HTTP $STATUS"
+            if [ "$STATUS" != "200" ]; then
+              echo "::error::Route $route returned HTTP $STATUS"
+              cat /tmp/next.log
+              exit 1
+            fi
+          done
+
+          BAD_STATUS=$(curl -s -o /dev/null -w "%{http_code}" "http://127.0.0.1:3100/api/daily-prophet?repo=../bad&sha=xyz")
+          echo "Invalid API param check -> HTTP $BAD_STATUS"
+          if [ "$BAD_STATUS" != "400" ]; then
+            echo "::error::Expected HTTP 400 for invalid API params, got $BAD_STATUS"
+            exit 1
+          fi

@@ -182,7 +182,7 @@ export function HeroCastleScene({ profile }: { profile: PortfolioProfile }) {
         </p>
 
         <h1
-          className={`font-magical text-5xl sm:text-7xl lg:text-[5.5rem] tracking-[0.08em] leading-[1.04] gold-engraved uppercase mb-4 ${
+          className={`font-magical min-h-[1.04em] text-5xl sm:text-7xl lg:text-[5.5rem] tracking-[0.08em] leading-[1.04] gold-engraved uppercase mb-4 ${
             lighting === "lumos" ? "" : "drop-shadow-[0_6px_28px_rgba(0,0,0,0.85)]"
           }`}
         >

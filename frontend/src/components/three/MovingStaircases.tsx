@@ -18,6 +18,7 @@ export interface StaircaseFloor {
 }
 
 const FLOORS: StaircaseFloor[] = [
+  { floor: "News", label: "The Daily Prophet", wing: "Developer Chronicles", href: "/daily-prophet", accent: "#F4C978", side: "right", pivotAngle: 6, note: "Live GitHub commits & stats" },
   { floor: "VII", label: "The Owlery", wing: "Contact", href: "/contact", accent: "#F4C978", side: "left", pivotAngle: -11, note: "Send a sealed owl missive" },
   { floor: "VI", label: "Enchanted Scroll", wing: "Resume", href: "/resume", accent: "#E8C176", side: "right", pivotAngle: 10, note: "Inspect & download CV" },
   { floor: "V", label: "Trophy Room", wing: "Achievements", href: "/achievements", accent: "#D4AF63", side: "left", pivotAngle: -8, note: "16+ verified credentials" },
@@ -459,7 +460,9 @@ export function GrandStaircaseSection() {
                     >
                       <div className="flex items-center gap-3 min-w-0">
                         <span
-                          className="w-8 h-8 shrink-0 rounded-frame border border-gold/55 day-inverse bg-[#0A0C16] flex items-center justify-center font-cinzel text-xs font-bold shadow-inner"
+                          className={`w-8 h-8 shrink-0 rounded-frame border border-gold/55 day-inverse bg-[#0A0C16] flex items-center justify-center font-cinzel font-bold shadow-inner ${
+                            f.floor.length > 3 ? "text-[8px] tracking-tight" : "text-xs"
+                          }`}
                           style={{ color: f.accent }}
                         >
                           {f.floor}
@@ -595,7 +598,9 @@ export function GrandStaircaseDrawer() {
                         }`}
                       >
                         <span
-                          className="w-7 h-7 rounded-frame border border-gold/45 day-inverse bg-[#0A0C16] flex items-center justify-center font-cinzel text-[10px] font-bold shrink-0"
+                          className={`w-7 h-7 rounded-frame border border-gold/45 day-inverse bg-[#0A0C16] flex items-center justify-center font-cinzel font-bold shrink-0 ${
+                            f.floor.length > 3 ? "text-[7px] tracking-tight" : "text-[10px]"
+                          }`}
                           style={{ color: f.accent }}
                         >
                           {f.floor}

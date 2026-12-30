@@ -416,7 +416,7 @@ export function RailwayWorldTrack({
             </g>
 
             {/* Vintage Wooden Station Nameboard */}
-            <g transform={`translate(0 ${RAIL_Y - 144})`}>
+            <g transform={`translate(0 ${RAIL_Y - 144})`} aria-hidden="true">
               <rect x="-78" y="38" width="4" height="24" fill="#3D2A1A" />
               <rect x="74" y="38" width="4" height="24" fill="#3D2A1A" />
               <rect

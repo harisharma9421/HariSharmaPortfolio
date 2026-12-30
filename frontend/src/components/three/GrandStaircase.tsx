@@ -20,6 +20,7 @@ import {
   FileText,
   GraduationCap,
   Mail,
+  Newspaper,
   RotateCcw,
   Sparkles,
   Wand2,
@@ -217,6 +218,13 @@ export function GrandStaircase({
               <RotateCcw className="w-3.5 h-3.5" />
               <span>Reset Camera</span>
             </button>
+            <Link
+              href="/daily-prophet"
+              className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-frame border border-gold/45 day-panel bg-[#121A2E] text-[11px] font-cinzel uppercase tracking-wider text-gold-pale hover:border-candlelight cursor-pointer"
+            >
+              <Newspaper className="w-3.5 h-3.5 text-gold" />
+              <span>The Daily Prophet</span>
+            </Link>
             <button
               type="button"
               onClick={() => setExperienceMode("recruiter")}

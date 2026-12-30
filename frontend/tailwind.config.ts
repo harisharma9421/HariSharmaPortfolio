@@ -74,8 +74,8 @@ const config: Config = {
         chamber: themed("panel", "23 36 58"),
       },
       fontFamily: {
-        magical: ["HarryPotter", "var(--font-harry-potter)", "var(--font-almendra)", "var(--font-cinzel-dec)", "serif"],
-        "harry-potter": ["HarryPotter", "var(--font-harry-potter)", "serif"],
+        magical: ["var(--font-harry-potter)", "HarryPotter", "var(--font-almendra)", "var(--font-cinzel-dec)", "serif"],
+        "harry-potter": ["var(--font-harry-potter)", "HarryPotter", "serif"],
         "cinzel-dec": ["var(--font-cinzel-dec)", "serif"],
         cinzel: ["var(--font-cinzel)", "serif"],
         cormorant: ["var(--font-cormorant)", "serif"],

@@ -7,6 +7,8 @@
     "build": "next build",
     "start": "next start",
     "lint": "next lint",
+    "check": "tsc --noEmit && next lint",
+    "predeployment": "tsc --noEmit && next lint && next build",
     "certificates:sync": "python scripts/sync-certificates.py"
   },
   "dependencies": {

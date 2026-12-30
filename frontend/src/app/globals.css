@@ -448,3 +448,163 @@ html.recruiter-mode *::after {
   animation-iteration-count: 1 !important;
   transition-duration: 0.01ms !important;
 }
+
+/* =====================================================================
+   THE DAILY PROPHET — Independent Nox (Dark Manuscript) & Lumos Themes
+   Never uses global invert/opacity/brightness filters.
+   ===================================================================== */
+.prophet-scope {
+  --prophet-page-bg: #0D0C12;
+  --prophet-paper: #1C1917;
+  --prophet-paper-2: #25201C;
+  --prophet-paper-deep: #14110F;
+  --prophet-ink: #E8DCC1;
+  --prophet-ink-muted: #B7A991;
+  --prophet-gold: #C5A059;
+  --prophet-gold-bright: #EED08E;
+  --prophet-rule: rgba(197, 160, 89, 0.30);
+  --prophet-rule-strong: rgba(197, 160, 89, 0.65);
+  --prophet-ribbon-bg: #641C23;
+  --prophet-ribbon-ink: #F5E6C8;
+  --prophet-input-bg: #14110F;
+  --prophet-cell-0: #29231E;
+  --prophet-cell-1: #5A4123;
+  --prophet-cell-2: #85602B;
+  --prophet-cell-3: #8F2B34;
+  --prophet-cell-4: #E0B96A;
+  --prophet-bar-a: #C5A059;
+  --prophet-bar-b: #8F2B34;
+  --prophet-diff-add: #7EE2A8;
+  --prophet-diff-del: #F29CA3;
+  --prophet-diff-add-bg: rgba(34, 120, 74, 0.22);
+  --prophet-diff-del-bg: rgba(145, 36, 48, 0.24);
+  --prophet-candle-glow: radial-gradient(ellipse at 50% 0%, rgba(197, 160, 89, 0.14) 0%, transparent 58%);
+  --prophet-paper-shadow: 0 34px 90px rgba(0, 0, 0, 0.85), 0 0 60px rgba(197, 160, 89, 0.08), inset 0 0 70px rgba(0, 0, 0, 0.45);
+  --prophet-grain-opacity: 0.09;
+  background-color: var(--prophet-page-bg);
+  color: var(--prophet-ink);
+}
+
+html.lumos .prophet-scope {
+  --prophet-page-bg: #E8DEC8;
+  --prophet-paper: #F5EBD4;
+  --prophet-paper-2: #ECE0C4;
+  --prophet-paper-deep: #E2D1AC;
+  --prophet-ink: #1C140C;
+  --prophet-ink-muted: #58412A;
+  --prophet-gold: #7A541C;
+  --prophet-gold-bright: #4D3310;
+  --prophet-rule: rgba(88, 60, 30, 0.30);
+  --prophet-rule-strong: #4A331C;
+  --prophet-ribbon-bg: #641C23;
+  --prophet-ribbon-ink: #FBF3DF;
+  --prophet-input-bg: #FCF6E8;
+  --prophet-cell-0: #E1D3B6;
+  --prophet-cell-1: #C7B084;
+  --prophet-cell-2: #9B7A47;
+  --prophet-cell-3: #7A3237;
+  --prophet-cell-4: #4A171E;
+  --prophet-bar-a: #8C6329;
+  --prophet-bar-b: #641C23;
+  --prophet-diff-add: #14532D;
+  --prophet-diff-del: #7F1D1D;
+  --prophet-diff-add-bg: #E1F2E7;
+  --prophet-diff-del-bg: #F8E5E7;
+  --prophet-candle-glow: radial-gradient(ellipse at 50% 0%, rgba(160, 120, 56, 0.16) 0%, transparent 62%);
+  --prophet-paper-shadow: 0 26px 65px rgba(55, 36, 16, 0.24), inset 0 0 55px rgba(107, 74, 34, 0.18);
+  --prophet-grain-opacity: 0.06;
+}
+
+.prophet-broadsheet {
+  position: relative;
+  background-color: var(--prophet-paper);
+  color: var(--prophet-ink);
+  box-shadow: var(--prophet-paper-shadow);
+  background-image:
+    linear-gradient(90deg, transparent 49.85%, var(--prophet-rule) 50%, transparent 50.15%),
+    linear-gradient(180deg, transparent 32%, rgba(0, 0, 0, 0.04) 32.1%, transparent 32.6%);
+}
+
+.prophet-grain-overlay {
+  pointer-events: none;
+  position: absolute;
+  inset: 0;
+  opacity: var(--prophet-grain-opacity);
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)' opacity='1'/%3E%3C/svg%3E");
+  mix-blend-mode: overlay;
+}
+
+.prophet-dropcap::first-letter {
+  float: left;
+  font-family: var(--font-harry-potter), "HarryPotter", var(--font-cinzel-dec), serif;
+  font-size: 3.35rem;
+  line-height: 0.82;
+  padding-right: 0.45rem;
+  padding-top: 0.16rem;
+  color: var(--prophet-gold-bright);
+}
+
+html.lumos .prophet-dropcap::first-letter {
+  color: var(--prophet-ribbon-bg);
+}
+
+@keyframes prophetInkDot {
+  0% { transform: translate(0, 0) scale(1); opacity: 0.9; }
+  100% { transform: translate(var(--dx, -4px), var(--dy, 8px)) scale(0.2); opacity: 0; }
+}
+
+.animate-ink-dot {
+  animation: prophetInkDot 0.65s ease-out forwards;
+}
+
+@keyframes prophetGearSpin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+@keyframes prophetGearSpinRev {
+  from { transform: rotate(360deg); }
+  to { transform: rotate(0deg); }
+}
+
+.animate-gear-spin {
+  animation: prophetGearSpin 16s linear infinite;
+  transform-box: fill-box;
+  transform-origin: center;
+}
+
+.animate-gear-spin-rev {
+  animation: prophetGearSpinRev 11s linear infinite;
+  transform-box: fill-box;
+  transform-origin: center;
+}
+
+@keyframes prophetInkDraw {
+  from { stroke-dashoffset: 180; }
+  to { stroke-dashoffset: 0; }
+}
+
+.animate-ink-draw {
+  stroke-dasharray: 180;
+  animation: prophetInkDraw 3.8s ease-in-out infinite alternate;
+}
+
+@keyframes prophetRuleReveal {
+  from { transform: scaleX(0); opacity: 0.3; }
+  to { transform: scaleX(1); opacity: 1; }
+}
+
+.animate-rule-reveal {
+  transform-origin: center;
+  animation: prophetRuleReveal 0.65s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-ink-dot,
+  .animate-gear-spin,
+  .animate-gear-spin-rev,
+  .animate-ink-draw,
+  .animate-rule-reveal {
+    animation: none !important;
+  }
+}

@@ -7,6 +7,7 @@ import { AnimatePresence, motion } from "framer-motion";
 import {
   Briefcase,
   Compass,
+  Github,
   Menu,
   Moon,
   Sparkles,
@@ -19,13 +20,26 @@ import {
 import { useGrimoire } from "@/context/GrimoireContext";
 import { CornerFlourishes } from "@/components/ui/OrnamentalFrame";
 
-const NAV_ITEMS = [
+const NAV_ITEMS: {
+  label: string;
+  href: string;
+  anchor: string;
+  tooltip?: string;
+  showIcon?: boolean;
+}[] = [
   { label: "Home", href: "/", anchor: "#home" },
   { label: "About", href: "/about", anchor: "#about" },
   { label: "Projects", href: "/projects", anchor: "#projects" },
   { label: "Skills", href: "/skills", anchor: "#skills" },
   { label: "Experience", href: "/experience", anchor: "#experience" },
   { label: "Achievements", href: "/achievements", anchor: "#achievements" },
+  {
+    label: "GitHub",
+    href: "/daily-prophet",
+    anchor: "#daily-prophet",
+    tooltip: "The Daily Prophet — Live GitHub Activity & Developer Chronicles",
+    showIcon: true,
+  },
   { label: "Resume", href: "/resume", anchor: "#resume" },
   { label: "Contact", href: "/contact", anchor: "#contact" },
 ];
@@ -89,7 +103,7 @@ export function MarauderNavbar() {
         {/* Desktop Marauder's Map Links */}
         <nav
           aria-label="Marauder's Map Navigation"
-          className="hidden xl:flex items-center gap-0.5 2xl:gap-1.5"
+          className="hidden xl:flex items-center gap-0.5 2xl:gap-1"
         >
           {NAV_ITEMS.map((item, idx) => {
             const active = isActive(item.href);
@@ -98,17 +112,22 @@ export function MarauderNavbar() {
                 <Link
                   href={item.href}
                   prefetch={true}
-                  className={`relative px-1.5 2xl:px-2 py-1.5 font-cinzel text-[10.5px] 2xl:text-[11px] tracking-[0.09em] 2xl:tracking-[0.13em] uppercase whitespace-nowrap transition-colors ${
+                  title={item.tooltip}
+                  aria-label={item.tooltip ? `${item.label} — ${item.tooltip}` : item.label}
+                  className={`relative inline-flex items-center gap-1 px-1 2xl:px-1.5 py-1.5 font-cinzel text-[9.5px] 2xl:text-[10.5px] tracking-[0.06em] 2xl:tracking-[0.1em] uppercase whitespace-nowrap transition-all ${
                     active
                       ? lighting === "lumos"
                         ? "text-[#4D3208] font-bold"
                         : "text-gold-light font-semibold"
                       : lighting === "lumos"
                       ? "text-[#3A2A1A] hover:text-[#4D3208]"
-                      : "text-[var(--text-primary)]/80 hover:text-gold-light"
+                      : "text-[var(--text-primary)]/80 hover:text-gold-light hover:drop-shadow-[0_0_8px_rgba(244,201,120,0.45)]"
                   }`}
                 >
-                  {item.label}
+                  {item.showIcon && (
+                    <Github className="w-3 h-3 shrink-0" aria-hidden="true" />
+                  )}
+                  <span>{item.label}</span>
                   {active && (
                     <>
                       <span
@@ -117,13 +136,13 @@ export function MarauderNavbar() {
                       />
                       <motion.span
                         layoutId="marauder-active-underline"
-                        className="absolute left-1.5 right-1.5 -bottom-0.5 h-[2px] bg-gradient-to-r from-transparent via-candlelight to-transparent"
+                        className="absolute left-1 right-1 -bottom-0.5 h-[2px] bg-gradient-to-r from-transparent via-candlelight to-transparent"
                       />
                     </>
                   )}
                 </Link>
                 {idx < NAV_ITEMS.length - 1 && (
-                  <span className="hidden min-[1440px]:inline text-gold/45 text-[7px] select-none" aria-hidden="true">
+                  <span className="hidden min-[1536px]:inline text-gold/45 text-[7px] select-none" aria-hidden="true">
                     ◆
                   </span>
                 )}
@@ -286,7 +305,10 @@ export function MarauderNavbar() {
                               : "text-parchment-ink hover:bg-parchment-ink/10"
                           }`}
                         >
-                          <span>{item.label}</span>
+                          <span className="inline-flex items-center gap-2">
+                            {item.showIcon && <Github className="w-3.5 h-3.5" aria-hidden="true" />}
+                            <span>{item.label}</span>
+                          </span>
                           <span aria-hidden="true">✦</span>
                         </Link>
                       </li>

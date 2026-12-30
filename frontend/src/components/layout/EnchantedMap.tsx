@@ -23,6 +23,7 @@ const MAP_NODES: MapNode[] = [
   { id: "chamber", label: "Chamber of Knowledge", subtitle: "Skills", href: "/skills", x: 22, y: 58 },
   { id: "pensieve", label: "The Pensieve", subtitle: "Experience", href: "/experience", x: 78, y: 58 },
   { id: "gallery", label: "Living Gallery", subtitle: "Certificates", href: "/achievements", x: 30, y: 80 },
+  { id: "prophet", label: "The Daily Prophet", subtitle: "GitHub News", href: "/daily-prophet", x: 50, y: 58 },
   { id: "resume", label: "Enchanted Scroll", subtitle: "Resume", href: "/resume", x: 52, y: 74 },
   { id: "owlery", label: "The Owlery", subtitle: "Contact", href: "/contact", x: 74, y: 82 },
 ];

@@ -22,6 +22,9 @@ export function GrimoireFooter() {
           <Link href="/projects" className="hover:text-gold-light transition-colors">
             Restricted Section
           </Link>
+          <Link href="/daily-prophet" className="hover:text-gold-light transition-colors">
+            Daily Prophet
+          </Link>
           <Link href="/resume" className="hover:text-gold-light transition-colors">
             Enchanted Scroll
           </Link>

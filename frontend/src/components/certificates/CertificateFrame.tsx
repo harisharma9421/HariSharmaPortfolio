@@ -66,7 +66,6 @@ export function CertificateFrame({
           event.preventDefault();
           onSelect(certificate);
         }}
-        aria-label={`${certificate.title} — click to preview certificate`}
         className={`relative block w-full text-left p-2.5 sm:p-3 rounded-[4px] border-2 ${style.outer} shadow-[0_14px_34px_rgba(0,0,0,0.65)] transition-all duration-300 ease-out group-hover:-translate-y-1.5 group-hover:shadow-[0_22px_48px_rgba(0,0,0,0.8),0_0_26px_rgba(246,210,139,0.22)] focus:outline-none focus-visible:ring-2 focus-visible:ring-candlelight cursor-pointer`}
       >
         {/* Decorative Antique Corner Dots */}

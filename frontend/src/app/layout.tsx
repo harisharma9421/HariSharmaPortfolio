@@ -13,10 +13,12 @@ import { GrimoireProvider } from "@/context/GrimoireContext";
 import { FALLBACK_PORTFOLIO } from "@/data/fallbackPortfolio";
 
 const RAW_SITE_URL =
-  process.env.NEXT_PUBLIC_SITE_URL ||
-  (process.env.VERCEL_PROJECT_PRODUCTION_URL
-    ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}`
-    : undefined);
+  process.env.VERCEL_ENV === "preview" && process.env.VERCEL_URL
+    ? `https://${process.env.VERCEL_URL}`
+    : process.env.NEXT_PUBLIC_SITE_URL ||
+      (process.env.VERCEL_PROJECT_PRODUCTION_URL
+        ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}`
+        : undefined);
 
 const SITE_URL = RAW_SITE_URL ? RAW_SITE_URL.replace(/\/+$/, "") : undefined;
 
@@ -156,6 +158,7 @@ export default function RootLayout({
       suppressHydrationWarning
     >
       <head>
+        <link rel="ard" href="/.well-known/ard.json" />
         <script dangerouslySetInnerHTML={{ __html:
           "try{if(localStorage.getItem('grimoire_lighting')==='lumos')document.documentElement.classList.add('lumos')}catch{}"
         }} />
